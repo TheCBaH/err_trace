@@ -15,6 +15,7 @@
             "version": "${localEnv:OCAML_VERSION}",
             "base-packages": "dune",
             "optional-packages": "octez-libs",
+            "ocaml-version-overrides": "alcotest#1.8.0@4.14.*",
             "system-packages": "cargo cmake libev-dev libgmp-dev pkg-config rustc",
             "repositories": "octez-2026 git+https://github.com/ocaml/opam-repository.git#4413cea89dc2809c85f68c88c6e28c410f664d95"
         }
