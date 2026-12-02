@@ -12,6 +12,7 @@
             "upgradePackages": "false"
         },
         "ghcr.io/thecbah/ocaml-features/ocaml:1": {
+            "pin-packages": "namespace-check git+https://github.com/TheCBaH/ocaml-namespace-check.git#c96e95cfada22e6c83c3d2ee8e02597b38eb88f4",
             "version": "${localEnv:OCAML_VERSION}",
             "packages": "ocamlformat#0.28.1 ppx_expect js_of_ocaml-compiler js_of_ocaml-ppx melange",
             "options": "ocaml-option-static",

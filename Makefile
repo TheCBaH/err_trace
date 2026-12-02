@@ -74,7 +74,7 @@ namespace-check:
 	$(DUNE) install --prefix $(NS_PREFIX) err_trace
 	ERR_TRACE_MELANGE=true $(DUNE) build -p err_trace-melange @install
 	ERR_TRACE_MELANGE=true $(DUNE) install --prefix $(NS_PREFIX) err_trace-melange
-	$(OPAM) exec -- scripts/namespace-check.sh --fail -q --prefix Err_trace \
+	$(OPAM) exec -- namespace-check --fail -q --prefix Err_trace \
 	  --exceptions scripts/namespace.exceptions --expect-libs scripts/namespace.expect \
 	  native=$(NS_PREFIX)/lib/err_trace melange=$(NS_PREFIX)/lib/err_trace-melange
 
